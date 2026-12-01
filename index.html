@@ -4308,7 +4308,7 @@ body{padding-bottom:calc(43px + env(safe-area-inset-bottom, 0px))}
 /* Original portrait used in the site's search preview. */
 .hero-portrait{margin:0;justify-self:center;width:min(100%,470px);aspect-ratio:3/4;overflow:visible;background:transparent;align-self:center}
 .hero-portrait img{display:block;width:100%;height:100%;object-fit:contain;object-position:center bottom}
-.hero-portrait img.hero-portrait-fallback{border-radius:14px}
+.hero-portrait img.hero-portrait-fallback{clip-path:polygon(0% 66%,16% 62%,29% 57%,32% 53%,27% 46%,26% 38%,30% 33%,28% 26%,32% 18%,40% 13%,48% 9%,58% 9%,69% 12%,76% 18%,77% 26%,74% 33%,76% 38%,72% 46%,67% 53%,65% 58%,80% 66%,92% 75%,97% 90%,100% 100%,0% 100%)}
 @media(max-width:930px){.hero-portrait{width:min(100%,380px);justify-self:center}}
 @media(max-width:520px){.hero-portrait{width:min(100%,310px)}}
 </style>
@@ -4342,7 +4342,39 @@ body{padding-bottom:calc(43px + env(safe-area-inset-bottom, 0px))}
 <a class="btn btn-ghost" href="#iletisim">İş Birliği İçin İletişim</a>
 </div>
 </div>
-<figure class="hero-portrait"><img src="images/berke-hero-portrait.webp" alt="Berke Deniz Yüksekdağ" width="1086" height="1448" fetchpriority="high" decoding="async" onerror="this.onerror=null;this.src='images/berke-google-profile.webp';this.classList.add('hero-portrait-fallback')"/></figure>
+<figure class="hero-portrait"><img id="heroPortraitImage" src="images/berke-hero-portrait.webp" alt="Berke Deniz Yüksekdağ" width="1086" height="1448" fetchpriority="high" decoding="async" onerror="useTransparentPortraitFallback(this)"/></figure>
+<script>
+function useTransparentPortraitFallback(target){
+  target.onerror=null;
+  const source=new Image();
+  source.onload=function(){
+    try{
+      const w=source.naturalWidth,h=source.naturalHeight;
+      const canvas=document.createElement('canvas');canvas.width=w;canvas.height=h;
+      const ctx=canvas.getContext('2d',{willReadFrequently:true});ctx.drawImage(source,0,0);
+      const frame=ctx.getImageData(0,0,w,h),px=frame.data,n=w*h;
+      const seen=new Uint8Array(n),queue=new Int32Array(n);let start=0,end=0;
+      function offer(i){
+        if(seen[i])return;
+        const k=i*4,hi=Math.max(px[k],px[k+1],px[k+2]),lo=Math.min(px[k],px[k+1],px[k+2]);
+        if(hi<=20 && hi-lo<=12){seen[i]=1;queue[end++]=i;}
+      }
+      for(let x=0;x<w;x++){offer(x);offer((h-1)*w+x);}
+      for(let y=0;y<h;y++){offer(y*w);offer(y*w+w-1);}
+      while(start<end){const i=queue[start++],x=i%w;px[i*4+3]=0;if(x>0)offer(i-1);if(x<w-1)offer(i+1);if(i>=w)offer(i-w);if(i<n-w)offer(i+w);}
+      if(end<n*.10)throw new Error('No removable background found');
+      ctx.putImageData(frame,0,0);
+      target.width=w;target.height=h;target.src=canvas.toDataURL('image/png');
+      target.classList.remove('hero-portrait-fallback');
+    }catch(err){
+      target.classList.add('hero-portrait-fallback');
+      target.src=source.src;
+    }
+  };
+  source.onerror=function(){target.style.visibility='hidden';};
+  source.src='images/berke-google-profile.webp';
+}
+</script>
 </div>
 </section>
 <!-- =====================================================
