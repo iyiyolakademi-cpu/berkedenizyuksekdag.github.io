@@ -64,9 +64,14 @@
         "Berke Deniz"
       ],
       "description": "Berke Deniz Yüksekdağ, İyi Yol Akademi mobil uygulamasını hayata geçiren, OynaBak girişimini geliştiren ve Buchee Social üzerinde çalışan girişimci, yazar ve yazılım geliştiricisidir.",
-      "mainEntityOfPage": {
-        "@id": "https://berkedenizyuksekdag.com/#webpage"
-      },
+      "mainEntityOfPage": [
+        {
+          "@id": "https://berkedenizyuksekdag.com/#webpage"
+        },
+        {
+          "@id": "https://mikrogazete.com/berke-deniz-yuksekdag"
+        }
+      ],
       "knowsAbout": [
         "Girişimcilik",
         "Dijital ürünler",
@@ -150,6 +155,9 @@
         },
         {
           "@id": "https://berkedenizyuksekdag.com/#iyiyolakademi-app"
+        },
+        {
+          "@id": "https://mikrogazete.com/berke-deniz-yuksekdag"
         }
       ],
       "description": "Berke Deniz Yüksekdağ'ın resmî girişimci ve yazar profili; İyi Yol Akademi, OynaBak, Buchee Social ve yayımlanan kitapları.",
@@ -252,6 +260,15 @@
         "url": "https://mikrogazete.com/"
       },
       "inLanguage": "tr"
+    },
+    {
+      "@type": "ProfilePage",
+      "@id": "https://mikrogazete.com/berke-deniz-yuksekdag",
+      "url": "https://mikrogazete.com/berke-deniz-yuksekdag",
+      "name": "Berke Deniz Yüksekdağ – Mikro Gazete yazar profili",
+      "mainEntity": {
+        "@id": "https://berkedenizyuksekdag.com/#person"
+      }
     }
   ]
 }
@@ -4299,8 +4316,12 @@ body{padding-bottom:calc(43px + env(safe-area-inset-bottom, 0px))}
 @media(max-width:930px){.language-switcher{order:1}.mobile-menu-btn{order:2}.nav-right{gap:9px}}
 @media(max-width:480px){.language-switcher{padding:3px;gap:1px}.language-switcher button{min-height:29px;min-width:31px;padding:5px 7px}.nav-inner{min-height:60px}}
 
+
+.roadmap-grid.roadmap-single{grid-template-columns:minmax(0,1fr)}
+.roadmap-grid.roadmap-single .roadmap-card{min-height:0}
+.column-author-link{text-decoration:underline;text-underline-offset:3px;text-decoration-thickness:1px}
 </style>
-<meta content="#ffffff" name="theme-color"/><meta content="website" property="og:type"/><meta content="tr_TR" property="og:locale"/><meta content="Berke Deniz Yüksekdağ | Girişimci" property="og:title"/><meta content="Berke Deniz Yüksekdağ; İyi Yol Akademi, OynaBak ve Buchee Social girişimlerinin geliştiricisi. Girişimleri, projeleri ve girişimcilik yolculuğu." property="og:description"/><meta content="https://berkedenizyuksekdag.com/" property="og:url"/><meta content="summary" name="twitter:card"/></head>
+<meta content="#ffffff" name="theme-color"/><meta content="tr_TR" property="og:locale"/></head>
 <body>
 <!-- =====================================================
      NAV
@@ -4308,7 +4329,7 @@ body{padding-bottom:calc(43px + env(safe-area-inset-bottom, 0px))}
 <nav aria-label="Ana menü" class="nav">
 <div class="nav-inner">
 <div class="nav-right">
-<ul class="nav-links" id="navLinks"><li><a href="#projeler" onclick="closeMobileMenu()">Girişimler</a></li><li><a href="#yol-haritasi" onclick="closeMobileMenu()">Yol Haritası</a></li><li><a href="#kadin-girisimci-ekibi" onclick="closeMobileMenu()">Girişimci Ekibi</a></li><li><a href="#hakkimda" onclick="closeMobileMenu()">Hakkımda</a></li><li><a href="#kitaplar" onclick="closeMobileMenu()">Yayınlar</a></li></ul>
+<ul class="nav-links" id="navLinks"><li><a href="#projeler" onclick="closeMobileMenu()">Girişimler</a></li><li><a href="#yol-haritasi" onclick="closeMobileMenu()">Yol Haritası</a></li><li><a href="https://mikrogazete.com/berke-deniz-yuksekdag" target="_blank" rel="noopener noreferrer" onclick="closeMobileMenu()">Köşe Yazılarım</a></li><li><a href="#hakkimda" onclick="closeMobileMenu()">Hakkımda</a></li><li><a href="#kitaplar" onclick="closeMobileMenu()">Yayınlar</a></li></ul>
 <a class="nav-contact" href="#iletisim">İletişim</a>
 <div class="language-switcher" role="group" aria-label="Site dilini seçin"><button type="button" data-language="tr" class="is-active" aria-pressed="true">TR</button><button type="button" data-language="en" aria-pressed="false">EN</button></div>
 <button aria-controls="navLinks" aria-expanded="false" aria-label="Menüyü aç" class="mobile-menu-btn" id="mobileMenuBtn" onclick="toggleMobileMenu()" type="button">☰</button>
@@ -4321,7 +4342,7 @@ body{padding-bottom:calc(43px + env(safe-area-inset-bottom, 0px))}
 <section aria-labelledby="heroTitle" class="hero" id="anasayfa">
 <div class="hero-inner venture-hero-inner">
 <div class="hero-text">
-<span class="eyebrow hero-kicker">GİRİŞİMCİ</span>
+<span class="eyebrow hero-kicker">GİRİŞİMCİ VE YAZAR</span>
 <h1 class="hero-title" id="heroTitle">Berke Deniz Yüksekdağ</h1>
 <p class="venture-hero-statement">Fikirleri gerçek ürünlere dönüştürüyorum.</p>
 <p class="hero-description">Teknoloji odaklı girişimler geliştiriyor; günlük hayattaki ihtiyaçlara karşılık veren dijital ürünler üzerinde çalışıyorum. İyi Yol Akademi, OynaBak ve Buchee Social ile büyüyen bu süreçte yeni iş fikirlerini araştırıyor, tasarlıyor ve adım adım hayata geçirmeyi hedefliyorum.</p>
@@ -4336,7 +4357,7 @@ body{padding-bottom:calc(43px + env(safe-area-inset-bottom, 0px))}
 <div class="venture-hero-panel-row"><div><strong>İyi Yol Akademi</strong><span>Mobil uygulama</span></div><small>Yayında</small></div>
 <div class="venture-hero-panel-row"><div><strong>OynaBak</strong><span>İşletme teknolojileri</span></div><small>Mevcut girişim</small></div>
 <div class="venture-hero-panel-row"><div><strong>Buchee Social</strong><span>Sosyal medya platformu</span></div><small>Geliştiriliyor</small></div>
-<div class="venture-hero-panel-row"><div><strong>Yeni girişimler</strong><span>Robotik, finans ve sosyal yazılımlar</span></div><small>Planlama</small></div>
+<div class="venture-hero-panel-row"><div><strong>SEN V1 Robot Projesi</strong><span>Robotik</span></div><small>Planlama</small></div>
 <a class="venture-panel-link" href="#yol-haritasi">Geliştirme yol haritasını görüntüle</a>
 </aside>
 </div>
@@ -4347,7 +4368,7 @@ body{padding-bottom:calc(43px + env(safe-area-inset-bottom, 0px))}
 <div aria-label="Çalışmalarımın özeti" class="stats-strip">
 <div class="stats-grid-main">
 <div class="stat"><span class="stat-value" data-count-target="3" data-count-suffix="">3</span><span class="stat-label">Mevcut girişim</span></div>
-<div class="stat"><span class="stat-value" data-count-target="4" data-count-suffix="">4</span><span class="stat-label">Planlanan yeni girişim</span></div>
+<div class="stat"><span class="stat-value" data-count-target="1" data-count-suffix="">1</span><span class="stat-label">Planlanan yeni girişim</span></div>
 <div class="stat"><span class="stat-value" data-count-target="10000" data-count-suffix="+">10.000+</span><span class="stat-label">İyi Yol Akademi indirme</span></div>
 <div class="stat"><span class="stat-value" data-count-target="35" data-count-suffix="+">35+</span><span class="stat-label">Toplam satılan OynaBak standı</span></div>
 <div class="stat"><span class="stat-value" data-count-target="2" data-count-suffix="">2</span><span class="stat-label">Yayımlanan kitap</span></div>
@@ -4468,96 +4489,29 @@ body{padding-bottom:calc(43px + env(safe-area-inset-bottom, 0px))}
 </div>
 </div>
 </section><section aria-labelledby="roadmapTitle" class="section roadmap-section" id="yol-haritasi">
-<div class="section-head venture-section-head"><span class="eyebrow">GELİŞTİRME YOL HARİTASI</span><h2 class="section-title" id="roadmapTitle">Planlanan Girişimlerim</h2><p class="section-desc">Aşağıdaki çalışmalar hedeflediğim girişim alanlarını gösteriyor. Bunları yayında olan ürünlerden ayrı tutuyorum; sıralama kesin çıkış veya teslim tarihi anlamına gelmiyor.</p></div>
-<div class="roadmap-grid">
+<div class="section-head venture-section-head"><span class="eyebrow">GELİŞTİRME YOL HARİTASI</span><h2 class="section-title" id="roadmapTitle">Planlanan Projem</h2><p class="section-desc">Gelecek çalışmalarım arasında yer alan SEN V1 Robot Projesi. Proje planlama aşamasındadır; kesin bir çıkış veya teslim tarihi bulunmuyor.</p></div>
+<div class="roadmap-grid roadmap-single">
 <article class="roadmap-card"><div class="roadmap-top"><span>ROBOTİK</span><span class="roadmap-status">Planlanan</span></div><h3>SEN V1 Robot Projesi</h3><p>İnsan-teknoloji etkileşimini temel alan bir robotik ürün fikri.</p><details><summary>Hedeflenen çalışma</summary><p>Kullanım senaryolarını araştırmak, tasarım yaklaşımını belirlemek ve geliştirilebilir bir ilk prototip için kapsam oluşturmak.</p></details></article>
-<article class="roadmap-card"><div class="roadmap-top"><span>FİNANS YAZILIMI</span><span class="roadmap-status">Planlanan</span></div><h3>Muhasebe ve Finans Yönetim Yazılımı</h3><p>Gelir-gider, stok, müşteri ilişkileri ve borç-alacak takibini daha pratik hâle getirecek bütünleşik yazılım fikri.</p><details><summary>Hedeflenen çalışma</summary><p>İşletmelerin ihtiyaçlarını araştırmak; finans takibi, otomasyon ve stok süreçleri için anlaşılır bir ürün taslağı oluşturmak.</p></details></article>
-<article class="roadmap-card"><div class="roadmap-top"><span>SOSYAL PLATFORMLAR</span><span class="roadmap-status">Planlanan</span></div><h3>Sosyal Medya Uygulaması</h3><p>İçerik paylaşımı, sosyal bağlantılar ve topluluk oluşturmayı merkeze alan bir dijital platform fikri.</p><details><summary>Hedeflenen çalışma</summary><p>Kullanıcı deneyimini, paylaşım yapısını ve topluluk güvenliğini araştırmak; ilk sürümün temel özelliklerini planlamak.</p></details></article>
-
-<article class="roadmap-card"><div class="roadmap-top"><span>İŞLETME YÖNETİMİ</span><span class="roadmap-status">Planlanan</span></div><h3>Petshop Yönetim Yazılımı</h3><p>Petshop işletmelerinin stok, ürün, satış ve müşteri işlemlerini tek yerden takip edebilmesine yönelik yazılım fikri.</p><details><summary>Hedeflenen çalışma</summary><p>Petshopların günlük operasyonlarını incelemek ve öncelikli yönetim araçlarını belirleyerek ilk ürün kapsamını oluşturmak.</p></details></article>
 </div>
 <div class="roadmap-bottom"><div><strong>Bir fikirden ilk ürüne</strong><p>Her yeni girişim için önce kullanıcı ihtiyacını anlamayı, ardından kapsamı netleştirip aşamalı geliştirme yapmayı hedefliyorum.</p></div><a href="#iletisim">İş Birliği İçin İletişim</a></div>
-</section><section aria-labelledby="womenTeamTitle" class="section women-team-section" data-filled="3" data-total="10" id="kadin-girisimci-ekibi">
-<div class="women-team-card">
-<div class="women-team-inner">
-<div class="women-team-copy">
-<div class="women-team-label">
-<span aria-hidden="true" class="women-team-label-dot"></span>
-          Yeni ekip oluşumu
-        </div>
-<h2 class="women-team-title" id="womenTeamTitle">Kadın <em>Girişimci Ekibi</em></h2>
-<p class="women-team-description">Kadın girişimcilerin fikir geliştirme, iş birliği ve proje üretme süreçlerinde bir araya gelebileceği <strong>10 kişilik bir ekip</strong> oluşturuyorum. Ekip yapısı ve katılım hakkında bilgi almak için iletişime geçebilirsiniz.</p>
-<div class="women-team-footer">
-<a aria-label="Kadın Girişimci Ekibi hakkında Instagram üzerinden bilgi al" class="women-team-link" href="https://www.instagram.com/berke_yuksekdag/" rel="noopener noreferrer" target="_blank">Katılım hakkında bilgi al <span aria-hidden="true">↗</span></a>
-<button aria-controls="womenTeamInfoDialog" aria-haspopup="dialog" class="women-team-about-button" id="womenTeamAboutOpen" type="button">Ekipte neler yapacağız? <span aria-hidden="true">→</span></button>
-</div>
-</div>
-<div aria-label="Kadın Girişimci Ekibi kontenjan doluluğu" aria-valuemax="10" aria-valuemin="0" aria-valuenow="3" aria-valuetext="10 kişilik kontenjanın 3'ü doldu" class="women-team-status" role="progressbar">
-<div class="women-team-status-top">
-<span class="women-team-status-label">Kontenjan durumu</span>
-<span class="women-team-status-pill">Ekip oluşturuluyor</span>
-</div>
-<div class="women-team-meter">
-<div aria-hidden="true" class="women-team-ring">
-<div class="women-team-ring-inner">
-<span class="women-team-percent" data-team-percent="">30%</span>
-<span class="women-team-percent-caption">Doluluk</span>
-</div>
-</div>
-<div class="women-team-numbers">
-<strong class="women-team-count">
-<span data-team-filled="">3</span> / <span data-team-total="">10</span>
-</strong>
-<p class="women-team-count-label" data-team-count-label="">10 kişilik kontenjanın 3’ü dolu</p>
-</div>
-</div>
-<div aria-hidden="true" class="women-team-seats">
-<span class="women-team-seat is-filled"></span>
-<span class="women-team-seat is-filled"></span>
-<span class="women-team-seat is-filled"></span>
-<span class="women-team-seat"></span>
-<span class="women-team-seat"></span>
-<span class="women-team-seat"></span>
-<span class="women-team-seat"></span>
-<span class="women-team-seat"></span>
-<span class="women-team-seat"></span>
-<span class="women-team-seat"></span>
-</div>
-<p class="women-team-remaining">
-<strong><span data-team-remaining="">7</span> kişilik yer</strong> kaldı.
-        </p>
-</div>
-</div>
-</div>
-</section><dialog aria-describedby="womenTeamDialogDesc" aria-labelledby="womenTeamDialogTitle" class="women-team-dialog" id="womenTeamInfoDialog">
-<div class="women-team-dialog-head">
-<span class="eyebrow">Kadın Girişimci Ekibi</span>
-<button aria-label="Bilgi penceresini kapat" class="women-team-dialog-close" id="womenTeamAboutClose" type="button">×</button>
-</div>
-<h2 id="womenTeamDialogTitle">Birlikte neler yapacağız?</h2>
-<p class="women-team-dialog-intro" id="womenTeamDialogDesc">Amacım, 10 kadın girişimciyle fikirleri konuştuğumuz, iş modellerini değerlendirdiğimiz ve uygulanabilir projeler için somut adımlar planladığımız bir ekip oluşturmak. Ekip henüz oluşum aşamasında; içerikler ve çalışma düzeni birlikte netleşecek.</p>
-<div class="women-team-dialog-grid">
-<div class="women-team-dialog-item"><span class="women-team-dialog-no">01</span><h3>Fikir geliştirme</h3><p>Günlük hayattaki sorunları, hedef kitleleri ve bu sorunlara sunulabilecek çözüm fikirlerini birlikte değerlendirmek.</p></div>
-<div class="women-team-dialog-item"><span class="women-team-dialog-no">02</span><h3>Girişim planlama</h3><p>İş modeli, temel maliyetler, ilk kullanıcıya ulaşma ve öncelikli adımlar konusunda çalışmak.</p></div>
-<div class="women-team-dialog-item"><span class="women-team-dialog-no">03</span><h3>Ürün ve proje çalışmaları</h3><p>Dijital ürün, uygulama veya farklı girişim fikirleri için araştırma, taslak ve prototip önerileri oluşturmak.</p></div>
-<div class="women-team-dialog-item"><span class="women-team-dialog-no">04</span><h3>Deneyim ve iş birliği</h3><p>Bilgi ve yetenekleri paylaşarak birbirinin fikrine yapıcı geri bildirim vermek, uygun alanlarda ekip çalışması yapmak.</p></div>
-</div>
-<div class="women-team-dialog-summary"><strong>Kimler için?</strong><p>Kendi fikri üzerinde düşünen, girişimcilik alanında öğrenmek veya bir ekiple üretmek isteyen kadınların kendilerini tanıtabileceği bir oluşum olarak planlanıyor. Katılım koşulları ve görev dağılımı iletişim sürecinde netleştirilecek.</p></div>
-<div class="women-team-dialog-actions">
-<a class="women-team-dialog-primary" href="https://www.instagram.com/berke_yuksekdag/" rel="noopener noreferrer" target="_blank">Katılım için iletişime geç ↗</a>
-<button class="women-team-dialog-secondary" id="womenTeamDialogDismiss" type="button">Kapat</button>
-</div>
-</dialog><section class="section" id="hakkimda">
+</section><section class="section" id="kose-yazilarim" aria-labelledby="columnTitle">
+<div class="section-head"><span class="eyebrow">YAZARLIK &amp; BASIN</span><h2 class="section-title" id="columnTitle">Köşe Yazılarım</h2><p class="section-desc">Mikro Gazete'de yayımlanan köşe yazılarıma ve güncel yazılarıma resmî yazar sayfamdan ulaşabilirsiniz.</p></div>
+<article class="press-card">
+<div class="press-logo-box"><img class="press-logo" src="images/mikrogazete-logo.webp" alt="Mikro Gazete logosu" loading="lazy" decoding="async" style="border-radius:8px"/></div>
+<div class="press-content"><div class="press-topline"><span class="press-kind">KÖŞE YAZARLIĞI</span><span class="press-source">Mikro Gazete</span></div><h3 class="press-title"><a class="column-author-link" href="https://mikrogazete.com/berke-deniz-yuksekdag" target="_blank" rel="noopener noreferrer">Berke Deniz Yüksekdağ</a></h3><p class="press-description">Teknoloji, girişimcilik ve yaşam üzerine yayımlanan yazılarımı keşfedin.</p></div>
+<a class="press-link" href="https://mikrogazete.com/berke-deniz-yuksekdag" target="_blank" rel="noopener noreferrer">Tüm Köşe Yazılarımı Oku <span aria-hidden="true">↗</span></a>
+</article></section><section class="section" id="hakkimda">
 <div class="about"><div class="about-text">
 <span class="eyebrow">KURUCUNUN NOTU</span><h2 class="section-title">Hakkımda</h2>
 <p><strong>Doğum tarihi:</strong> <time datetime="2006-05-19">19 Mayıs 2006</time> · <strong>Doğum yeri:</strong> Konak, İzmir, Türkiye.</p>
 <p>Ben Berke Deniz Yüksekdağ. Girişimcilik ve teknoloji alanında, <strong>ihtiyaçlardan yola çıkan fikirleri kullanılabilir ürünlere dönüştürmek</strong> için çalışıyorum.</p>
 <p><strong>İyi Yol Akademi</strong> mobil uygulamasını hayata geçirdim ve <strong>OynaBak</strong> girişimini geliştirdim. Yazarlık geçmişim de üretme yaklaşımımın bir parçası; yayımlanmış iki kitabım bulunuyor.</p>
-<p>Gelecek çalışmalarım arasında <strong>SEN V1 robot projesi</strong>, <strong>muhasebe ve finans yazılımı</strong>, <strong>sosyal medya uygulaması</strong> ve <strong>petshop yönetim yazılımı</strong> var. Bu fikirleri araştırma ve geliştirme süreçleriyle adım adım ilerletmeyi hedefliyorum.</p>
+<p>Gelecek çalışmalarım arasında <strong>SEN V1 robot projesi</strong> yer alıyor. Araştırma ve geliştirme süreçleriyle projeyi adım adım ilerletmeyi hedefliyorum.</p>
+<p>Mikro Gazete'de yayımlanan <a href="https://mikrogazete.com/berke-deniz-yuksekdag" target="_blank" rel="noopener noreferrer" class="column-author-link">köşe yazılarımı</a> da yazar profilim üzerinden okuyabilirsiniz.</p>
 <a class="social-btn" href="https://www.instagram.com/berke_yuksekdag/" rel="noopener noreferrer" target="_blank">Instagram üzerinden iletişim</a>
 </div></div>
 </section>
-<!-- Kadın Girişimci Ekibi: erişilebilir bilgi penceresi -->
+
 
 <section class="section" id="kitaplar">
 <div class="section-head">
@@ -4993,7 +4947,7 @@ body{padding-bottom:calc(43px + env(safe-area-inset-bottom, 0px))}
 <h2 class="section-title">Yazılarım</h2>
 <p class="section-desc">Hayat, kişisel gelişim, yazarlık ve girişimcilik üzerine notlarım.</p>
 </div>
-<div class="publish-note"><span class="publish-badge">Güncel Yazılar</span><p class="publish-text">Yeni içerikler yayımlandıkça burada yer alır.</p></div>
+<div class="publish-note"><span class="publish-badge">Güncel Yazılar</span><p class="publish-text">Yeni içerikler yayımlandıkça burada yer alır. <a class="column-author-link" href="https://mikrogazete.com/berke-deniz-yuksekdag" target="_blank" rel="noopener noreferrer">Mikro Gazete köşe yazılarım</a></p></div>
 <div class="blog-filters" id="blogFilters">
 <button class="blog-filter-btn active" onclick="filterBlog('all',this)">
 
@@ -5069,7 +5023,7 @@ body{padding-bottom:calc(43px + env(safe-area-inset-bottom, 0px))}
 <footer id="iletisim">
 <div class="footer-inner">
 <div class="footer-main"><span class="eyebrow">İş Birlikleri &amp; İletişim</span><h2>Bir fikriniz mi var?</h2><p>Yeni girişim fikirleri, ortak çalışmalar ve iş birlikleri için Instagram üzerinden iletişime geçebilirsiniz.</p><a class="footer-primary-link" href="https://www.instagram.com/berke_yuksekdag/" rel="noopener noreferrer" target="_blank">Instagram’da mesaj gönder ↗</a></div>
-<div class="footer-meta"><strong>Berke Deniz Yüksekdağ</strong><span>Girişimci</span><div class="footer-social"><a href="https://www.instagram.com/berke_yuksekdag/" rel="noopener noreferrer" target="_blank">Instagram</a><a href="https://www.linkedin.com/in/berke-deniz-y%C3%BCksekda%C4%9F-4607603a8/" rel="noopener noreferrer" target="_blank">LinkedIn</a></div></div>
+<div class="footer-meta"><strong>Berke Deniz Yüksekdağ</strong><span>Girişimci ve Yazar</span><div class="footer-social"><a href="https://www.instagram.com/berke_yuksekdag/" rel="noopener noreferrer" target="_blank">Instagram</a><a href="https://www.linkedin.com/in/berke-deniz-y%C3%BCksekda%C4%9F-4607603a8/" rel="noopener noreferrer" target="_blank">LinkedIn</a><a href="https://mikrogazete.com/berke-deniz-yuksekdag" target="_blank" rel="noopener noreferrer">Mikro Gazete</a></div></div>
 <div class="footer-bottom"><span>© 2026 Berke Deniz Yüksekdağ · Tüm hakları saklıdır.</span><a href="#anasayfa">Başa dön ↑</a>
 </div>
 </div>
@@ -5690,70 +5644,8 @@ function toggleTimeline(){
     : "Zaman Çizelgesini Gör";
 }
 </script>
-<script>
-/* Kontenjanı değiştirmek için #kadin-girisimci-ekibi içindeki
-   data-filled değerini güncelleyin (örn. 4). Tüm rakamlar,
-   yüzde ve doluluk grafiği otomatik yenilenir. */
-(function(){
-  const section = document.getElementById('kadin-girisimci-ekibi');
-  if (!section) return;
-  const total = Math.max(1, Math.floor(Number(section.dataset.total) || 10));
-  const filled = Math.max(0, Math.min(total, Math.floor(Number(section.dataset.filled) || 0)));
-  const percentage = Math.round(100 * filled / total);
-  const update = (selector, value) => {
-    const el = section.querySelector(selector);
-    if (el) el.textContent = String(value);
-  };
-  update('[data-team-filled]', filled);
-  update('[data-team-count-label]', total + ' kişilik kontenjanın ' + filled + '’ü dolu');
-  update('[data-team-total]', total);
-  update('[data-team-remaining]', total - filled);
-  update('[data-team-percent]', percentage + '%');
-  const ring = section.querySelector('.women-team-ring');
-  if (ring) ring.style.setProperty('--team-angle', (360 * filled / total) + 'deg');
-  const status = section.querySelector('[role="progressbar"]');
-  if (status) {
-    status.setAttribute('aria-valuemax', String(total));
-    status.setAttribute('aria-valuenow', String(filled));
-    status.setAttribute('aria-valuetext', total + " kişilik kontenjanın " + filled + "'ü doldu");
-  }
-  const seats = section.querySelector('.women-team-seats');
-  if (seats) {
-    seats.replaceChildren();
-    for (let i = 0; i < total; i++) {
-      const seat = document.createElement('span');
-      seat.className = 'women-team-seat' + (i < filled ? ' is-filled' : '');
-      seats.appendChild(seat);
-    }
-  }
-})();
-</script>
-<script>
-(function(){
-  const popup = document.getElementById('womenTeamInfoDialog');
-  const opener = document.getElementById('womenTeamAboutOpen');
-  if (!popup || !opener) return;
-  const closeControls = [
-    document.getElementById('womenTeamAboutClose'),
-    document.getElementById('womenTeamDialogDismiss')
-  ];
-  opener.addEventListener('click', function(){
-    if (!popup.open) {
-      popup.showModal();
-      document.getElementById('womenTeamAboutClose')?.focus();
-    }
-  });
-  closeControls.forEach(function(button){
-    button?.addEventListener('click', function(){popup.close();});
-  });
-  popup.addEventListener('click', function(event){
-    if (event.target !== popup) return;
-    const rect = popup.getBoundingClientRect();
-    if(event.clientX < rect.left || event.clientX > rect.right || event.clientY < rect.top || event.clientY > rect.bottom) popup.close();
-  });
-  popup.addEventListener('close', function(){opener.focus();});
-})();
-</script>
+
+
 <script>
 /* Sayaçların yalnızca görünür olduklarında, bir kez animasyonla artması */
 (function () {
