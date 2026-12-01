@@ -3,7 +3,7 @@
 <html lang="tr">
 <head>
 <meta charset="utf-8"/>
-<title>Berke Deniz Yüksekdağ | Girişimci</title>
+<title>Berke Deniz Yüksekdağ | Girişimci ve Yazar</title>
 <link href="favicon.ico" rel="icon" type="image/x-icon"/>
 <meta content="width=device-width, initial-scale=1.0" name="viewport"/>
 <meta content="Berke Deniz Yüksekdağ’ın teknoloji girişimlerini, İyi Yol Akademi, OynaBak ve Buchee Social çalışmalarını, yeni yazılım planlarını ve girişimcilik yolculuğunu keşfedin." name="description"/>
@@ -11,7 +11,7 @@
 <link rel="alternate" hreflang="tr" href="https://berkedenizyuksekdag.com/" />
 <link rel="alternate" hreflang="en" href="https://berkedenizyuksekdag.com/?lang=en" />
 <link rel="alternate" hreflang="x-default" href="https://berkedenizyuksekdag.com/" />
-<meta name="i18n-title-en" content="Berke Deniz Yüksekdağ | Entrepreneur" />
+<meta name="i18n-title-en" content="Berke Deniz Yüksekdağ | Entrepreneur and Author" />
 <meta content="index, follow, max-image-preview:large" name="robots"/>
 <meta property="og:type" content="profile"/>
 <meta property="og:title" content="Berke Deniz Yüksekdağ | Girişimci ve Yazar"/>
@@ -19,6 +19,10 @@
 <meta property="og:url" content="https://berkedenizyuksekdag.com/"/>
 <meta property="og:image" content="https://berkedenizyuksekdag.com/images/berke-google-profile.webp"/>
 <meta name="twitter:card" content="summary_large_image"/>
+<meta name="twitter:title" content="Berke Deniz Yüksekdağ | Girişimci ve Yazar"/>
+<meta name="twitter:description" content="Berke Deniz Yüksekdağ’ın girişimleri, teknoloji projeleri, kitapları ve resmî biyografisi."/>
+<meta name="twitter:image" content="https://berkedenizyuksekdag.com/images/berke-google-profile.webp"/>
+<meta property="og:image:alt" content="Berke Deniz Yüksekdağ"/>
 <link href="https://fonts.googleapis.com" rel="preconnect"/>
 <link crossorigin="" href="https://fonts.gstatic.com" rel="preconnect"/>
 <link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,400;9..144,500;9..144,600;9..144,700&amp;family=Manrope:wght@400;500;600;700;800&amp;family=JetBrains+Mono:wght@400;500;600&amp;display=swap" rel="stylesheet"/>
@@ -27,12 +31,13 @@
   "@context": "https://schema.org",
   "@graph": [
     {
-      "@context": "https://schema.org",
       "@type": "Person",
       "@id": "https://berkedenizyuksekdag.com/#person",
       "name": "Berke Deniz Yüksekdağ",
       "url": "https://berkedenizyuksekdag.com/",
-      "image": "https://berkedenizyuksekdag.com/images/berke-google-profile.webp",
+      "image": {
+        "@id": "https://berkedenizyuksekdag.com/#profile-image"
+      },
       "jobTitle": [
         "Girişimci",
         "Yazar",
@@ -46,7 +51,10 @@
           "name": "İzmir"
         }
       },
-      "nationality": "Turkish",
+      "nationality": {
+        "@type": "Country",
+        "name": "Türkiye"
+      },
       "knowsLanguage": [
         "Türkçe",
         "English"
@@ -55,7 +63,7 @@
         "Berke Yüksekdağ",
         "Berke Deniz"
       ],
-      "description": "Berke Deniz Yüksekdağ, İyi Yol Akademi mobil uygulamasını hayata geçiren, OynaBak ve Buchee Social girişimleri üzerinde çalışan girişimci, yazar ve yazılım geliştiricisidir.",
+      "description": "Berke Deniz Yüksekdağ, İyi Yol Akademi mobil uygulamasını hayata geçiren, OynaBak girişimini geliştiren ve Buchee Social üzerinde çalışan girişimci, yazar ve yazılım geliştiricisidir.",
       "mainEntityOfPage": {
         "@id": "https://berkedenizyuksekdag.com/#webpage"
       },
@@ -70,18 +78,9 @@
       "sameAs": [
         "https://www.instagram.com/berke_yuksekdag/",
         "https://www.linkedin.com/in/berke-deniz-y%C3%BCksekda%C4%9F-4607603a8/",
-        "https://medium.com/@iyiyolakademi"
+        "https://mikrogazete.com/berke-deniz-yuksekdag"
       ],
       "affiliation": [
-        {
-          "@id": "https://oynabak.com/#organization",
-          "@type": "Organization",
-          "name": "OynaBak",
-          "url": "https://oynabak.com/"
-        }
-      ],
-      "birthDate": "2006-05-19",
-      "founder": [
         {
           "@id": "https://berkedenizyuksekdag.com/#iyiyolakademi"
         },
@@ -89,11 +88,7 @@
           "@id": "https://oynabak.com/#organization"
         }
       ],
-      "subjectOf": [
-        {
-          "@id": "https://berkedenizyuksekdag.com/#website"
-        }
-      ],
+      "birthDate": "2006-05-19",
       "hasOccupation": [
         {
           "@type": "Occupation",
@@ -107,14 +102,6 @@
           "@type": "Occupation",
           "name": "Yazılım geliştirici"
         }
-      ],
-      "workExample": [
-        {
-          "@id": "https://berkedenizyuksekdag.com/#book-hayat"
-        },
-        {
-          "@id": "https://berkedenizyuksekdag.com/#book-karanlik"
-        }
       ]
     },
     {
@@ -125,13 +112,16 @@
       "inLanguage": "tr-TR",
       "publisher": {
         "@id": "https://berkedenizyuksekdag.com/#person"
+      },
+      "about": {
+        "@id": "https://berkedenizyuksekdag.com/#person"
       }
     },
     {
       "@type": "ProfilePage",
       "@id": "https://berkedenizyuksekdag.com/#webpage",
       "url": "https://berkedenizyuksekdag.com/",
-      "name": "Berke Deniz Yüksekdağ | Girişimci",
+      "name": "Berke Deniz Yüksekdağ | Girişimci ve Yazar",
       "mainEntity": {
         "@id": "https://berkedenizyuksekdag.com/#person"
       },
@@ -139,13 +129,35 @@
         "@id": "https://berkedenizyuksekdag.com/#website"
       },
       "inLanguage": "tr-TR",
-      "mentions": {
-        "@id": "https://oynabak.com/#organization"
-      },
+      "mentions": [
+        {
+          "@id": "https://berkedenizyuksekdag.com/#iyiyolakademi"
+        },
+        {
+          "@id": "https://oynabak.com/#organization"
+        },
+        {
+          "@id": "https://bucheesocial.com/#project"
+        },
+        {
+          "@id": "https://berkedenizyuksekdag.com/#book-hayat"
+        },
+        {
+          "@id": "https://berkedenizyuksekdag.com/#book-karanlik"
+        },
+        {
+          "@id": "https://mikrogazete.com/dunyadan-sonra-insanligin-yeni-evi-mars-olabilir-mi"
+        },
+        {
+          "@id": "https://berkedenizyuksekdag.com/#iyiyolakademi-app"
+        }
+      ],
       "description": "Berke Deniz Yüksekdağ'ın resmî girişimci ve yazar profili; İyi Yol Akademi, OynaBak, Buchee Social ve yayımlanan kitapları.",
       "primaryImageOfPage": {
-        "@type": "ImageObject",
-        "url": "https://berkedenizyuksekdag.com/images/berke-google-profile.webp"
+        "@id": "https://berkedenizyuksekdag.com/#profile-image"
+      },
+      "about": {
+        "@id": "https://berkedenizyuksekdag.com/#person"
       }
     },
     {
@@ -161,14 +173,11 @@
       "@type": "Organization",
       "@id": "https://berkedenizyuksekdag.com/#iyiyolakademi",
       "name": "İyi Yol Akademi",
-      "url": "https://play.google.com/store/apps/details?id=com.iyiyolakademi",
+      "url": "https://berkedenizyuksekdag.com/#iyi-yol",
       "founder": {
         "@id": "https://berkedenizyuksekdag.com/#person"
       },
-      "sameAs": [
-        "https://play.google.com/store/apps/details?id=com.iyiyolakademi",
-        "https://apps.apple.com/tr/app/i-yi-yol-akademi/id6751721028"
-      ]
+      "logo": "https://berkedenizyuksekdag.com/images/iyi-yol-logo.png"
     },
     {
       "@type": "Book",
@@ -177,7 +186,8 @@
       "author": {
         "@id": "https://berkedenizyuksekdag.com/#person"
       },
-      "inLanguage": "tr"
+      "inLanguage": "tr",
+      "image": "https://berkedenizyuksekdag.com/images/hayat-uzerine-sohbetler.jpg"
     },
     {
       "@type": "Book",
@@ -185,6 +195,61 @@
       "name": "Karanlığın İçinden Aydınlığa",
       "author": {
         "@id": "https://berkedenizyuksekdag.com/#person"
+      },
+      "inLanguage": "tr",
+      "image": "https://berkedenizyuksekdag.com/images/karanligin-icinden-aydinliga.jpg"
+    },
+    {
+      "@type": "ImageObject",
+      "@id": "https://berkedenizyuksekdag.com/#profile-image",
+      "contentUrl": "https://berkedenizyuksekdag.com/images/berke-google-profile.webp",
+      "url": "https://berkedenizyuksekdag.com/images/berke-google-profile.webp",
+      "caption": "Berke Deniz Yüksekdağ"
+    },
+    {
+      "@type": "MobileApplication",
+      "@id": "https://berkedenizyuksekdag.com/#iyiyolakademi-app",
+      "name": "İyi Yol Akademi",
+      "url": "https://berkedenizyuksekdag.com/#iyi-yol",
+      "sameAs": [
+        "https://play.google.com/store/apps/details?id=com.iyiyolakademi",
+        "https://apps.apple.com/tr/app/i-yi-yol-akademi/id6751721028"
+      ],
+      "operatingSystem": [
+        "Android",
+        "iOS"
+      ],
+      "applicationCategory": "LifestyleApplication",
+      "creator": {
+        "@id": "https://berkedenizyuksekdag.com/#person"
+      },
+      "publisher": {
+        "@id": "https://berkedenizyuksekdag.com/#iyiyolakademi"
+      }
+    },
+    {
+      "@type": "Project",
+      "@id": "https://bucheesocial.com/#project",
+      "name": "Buchee Social",
+      "url": "https://bucheesocial.com/",
+      "description": "Geliştirme aşamasındaki sosyal medya platformu.",
+      "founder": {
+        "@id": "https://berkedenizyuksekdag.com/#person"
+      }
+    },
+    {
+      "@type": "Article",
+      "@id": "https://mikrogazete.com/dunyadan-sonra-insanligin-yeni-evi-mars-olabilir-mi",
+      "url": "https://mikrogazete.com/dunyadan-sonra-insanligin-yeni-evi-mars-olabilir-mi",
+      "headline": "Dünya'dan Sonra: İnsanlığın Yeni Evi Mars Olabilir mi?",
+      "datePublished": "2026-11-15",
+      "author": {
+        "@id": "https://berkedenizyuksekdag.com/#person"
+      },
+      "publisher": {
+        "@type": "Organization",
+        "name": "Mikro Gazetesi",
+        "url": "https://mikrogazete.com/"
       },
       "inLanguage": "tr"
     }
