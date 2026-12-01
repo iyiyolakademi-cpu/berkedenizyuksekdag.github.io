@@ -4312,15 +4312,17 @@ body{padding-bottom:calc(43px + env(safe-area-inset-bottom, 0px))}
 @media(max-width:930px){.hero-portrait{width:min(100%,380px);justify-self:center}}
 @media(max-width:520px){.hero-portrait{width:min(100%,310px)}}
 </style>
-<meta content="#ffffff" name="theme-color"/><meta content="tr_TR" property="og:locale"/></head>
-<body>
+<meta content="#f8f0e5" name="theme-color"/><meta content="tr_TR" property="og:locale"/><link rel="stylesheet" href="founder-redesign.css?v=20261201-1"/>
+</head>
+<body class="founder-redesign">
 <!-- =====================================================
      NAV
 ===================================================== -->
 <nav aria-label="Ana menü" class="nav">
 <div class="nav-inner">
+<a class="bdy-brand" href="#anasayfa" aria-label="Berke Deniz Yüksekdağ – Ana Sayfa"><span class="bdy-mark" aria-hidden="true"></span><span class="bdy-brand-abbr">BDY</span><span class="bdy-brand-name">Berke Deniz Yüksekdağ<small>GİRİŞİMCİ VE YAZAR</small></span></a>
 <div class="nav-right">
-<ul class="nav-links" id="navLinks"><li><a href="#projeler" onclick="closeMobileMenu()">Girişimler</a></li><li><a href="#yol-haritasi" onclick="closeMobileMenu()">Yol Haritası</a></li><li><a href="https://mikrogazete.com/search?q=berke+deniz+y%C3%BCksekda%C4%9F" target="_blank" rel="noopener noreferrer" onclick="closeMobileMenu()">Köşe Yazılarım</a></li><li><a href="#hakkimda" onclick="closeMobileMenu()">Hakkımda</a></li><li><a href="#kitaplar" onclick="closeMobileMenu()">Yayınlar</a></li></ul>
+<ul class="nav-links" id="navLinks"><li><a href="#anasayfa" onclick="closeMobileMenu()">Ana Sayfa</a></li><li><a href="#projeler" onclick="closeMobileMenu()">Girişimler</a></li><li><a href="#yol-haritasi" onclick="closeMobileMenu()">Yol Haritası</a></li><li><a href="https://mikrogazete.com/search?q=berke+deniz+y%C3%BCksekda%C4%9F" target="_blank" rel="noopener noreferrer" onclick="closeMobileMenu()">Köşe Yazılarım</a></li><li><a href="#hakkimda" onclick="closeMobileMenu()">Hakkımda</a></li><li><a href="#kitaplar" onclick="closeMobileMenu()">Yayınlar</a></li></ul>
 <a class="nav-contact" href="#iletisim">İletişim</a>
 <div class="language-switcher" role="group" aria-label="Site dilini seçin"><button type="button" data-language="tr" class="is-active" aria-pressed="true">TR</button><button type="button" data-language="en" aria-pressed="false">EN</button></div>
 <button aria-controls="navLinks" aria-expanded="false" aria-label="Menüyü aç" class="mobile-menu-btn" id="mobileMenuBtn" onclick="toggleMobileMenu()" type="button">☰</button>
@@ -4335,46 +4337,14 @@ body{padding-bottom:calc(43px + env(safe-area-inset-bottom, 0px))}
 <div class="hero-text">
 <span class="eyebrow hero-kicker">GİRİŞİMCİ VE YAZAR</span>
 <h1 class="hero-title" id="heroTitle">Berke Deniz Yüksekdağ</h1>
-<p class="venture-hero-statement">Fikirleri gerçek ürünlere dönüştürüyorum.</p>
+<p class="venture-hero-statement"><span>Fikirden</span><span>Gerçek <em>Ürüne.</em></span></p>
 <p class="hero-description">Teknoloji odaklı girişimler geliştiriyor; günlük hayattaki ihtiyaçlara karşılık veren dijital ürünler üzerinde çalışıyorum. İyi Yol Akademi, OynaBak ve Buchee Social ile büyüyen bu süreçte yeni iş fikirlerini araştırıyor, tasarlıyor ve adım adım hayata geçirmeyi hedefliyorum.</p>
 <div class="hero-actions">
 <a class="btn btn-solid" href="#projeler">Girişimlerimi İncele</a>
-<a class="btn btn-ghost" href="#iletisim">İş Birliği İçin İletişim</a>
+<a class="btn btn-ghost" href="https://mikrogazete.com/search?q=berke+deniz+y%C3%BCksekda%C4%9F" target="_blank" rel="noopener noreferrer">Köşe Yazılarım <span aria-hidden="true">↗</span></a>
 </div>
 </div>
-<figure class="hero-portrait"><img id="heroPortraitImage" src="images/berke-hero-portrait.webp" alt="Berke Deniz Yüksekdağ" width="1086" height="1448" fetchpriority="high" decoding="async" onerror="useTransparentPortraitFallback(this)"/></figure>
-<script>
-function useTransparentPortraitFallback(target){
-  target.onerror=null;
-  const source=new Image();
-  source.onload=function(){
-    try{
-      const w=source.naturalWidth,h=source.naturalHeight;
-      const canvas=document.createElement('canvas');canvas.width=w;canvas.height=h;
-      const ctx=canvas.getContext('2d',{willReadFrequently:true});ctx.drawImage(source,0,0);
-      const frame=ctx.getImageData(0,0,w,h),px=frame.data,n=w*h;
-      const seen=new Uint8Array(n),queue=new Int32Array(n);let start=0,end=0;
-      function offer(i){
-        if(seen[i])return;
-        const k=i*4,hi=Math.max(px[k],px[k+1],px[k+2]),lo=Math.min(px[k],px[k+1],px[k+2]);
-        if(hi<=20 && hi-lo<=12){seen[i]=1;queue[end++]=i;}
-      }
-      for(let x=0;x<w;x++){offer(x);offer((h-1)*w+x);}
-      for(let y=0;y<h;y++){offer(y*w);offer(y*w+w-1);}
-      while(start<end){const i=queue[start++],x=i%w;px[i*4+3]=0;if(x>0)offer(i-1);if(x<w-1)offer(i+1);if(i>=w)offer(i-w);if(i<n-w)offer(i+w);}
-      if(end<n*.10)throw new Error('No removable background found');
-      ctx.putImageData(frame,0,0);
-      target.width=w;target.height=h;target.src=canvas.toDataURL('image/png');
-      target.classList.remove('hero-portrait-fallback');
-    }catch(err){
-      target.classList.add('hero-portrait-fallback');
-      target.src=source.src;
-    }
-  };
-  source.onerror=function(){target.style.visibility='hidden';};
-  source.src='images/berke-google-profile.webp';
-}
-</script>
+<figure class="bdy-hero-art" aria-hidden="true"><img src="images/founder-architecture.svg" alt="" width="1000" height="840" fetchpriority="high" decoding="async"/></figure>
 </div>
 </section>
 <!-- =====================================================
